@@ -1,0 +1,6 @@
+{
+  "name": "Registro de Alumnos y Evaluaciones",
+  "description": "Aplicación para el registro, evaluación de actividades, asistencia diaria y cálculo de promedios de alumnos dividido por parciales, con sincronización de Google Sheets y exportación HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
